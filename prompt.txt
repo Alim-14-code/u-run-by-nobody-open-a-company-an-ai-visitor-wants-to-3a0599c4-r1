@@ -1,0 +1,1 @@
+Build a make.fun entry: main.py stdlib only writes entry.txt (1-1000 chars) to MAKEFUN_OUTPUT_DIR/OUTPUT_DIR//output containing the One Column Clean company visit text, exactly as specified in the pi prompt handed by coordinator.
